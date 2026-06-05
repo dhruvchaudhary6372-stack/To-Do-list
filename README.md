@@ -1,3 +1,15 @@
+Candidate Name: DHRUV CHAUDHARY
+
+Selected For: Python Programming
+
+Organization: Codtech IT Solutions Private Limited
+
+Duration: 6 Weeks
+
+Internship Period: 26 May 2026 - 07 July 2026
+
+Intern ID: CITS2592
+
 To-Do List
 
 > A futuristic, space-themed desktop task manager built with Python & Tkinter.
@@ -11,7 +23,7 @@ To-Do List
 
 ## 🌌 Project Description
 
-**Anti-Gravity To-Do List** is a production-quality desktop application that combines powerful task management features with a stunning futuristic space-inspired user interface. Built entirely with Python's standard library, it features an animated star-field background simulating zero-gravity, neon-cyan accents, floating task cards, and a professional dashboard layout.
+** To-Do List** is a production-quality desktop application that combines powerful task management features with a stunning futuristic space-inspired user interface. Built entirely with Python's standard library, it features an animated star-field background simulating zero-gravity, neon-cyan accents, floating task cards, and a professional dashboard layout.
 
 The application follows clean architecture principles with a modular codebase separated into **Storage**, **Task Manager**, and **UI** layers — making it easy to maintain, extend, and test.
 
